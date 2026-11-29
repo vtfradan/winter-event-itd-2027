@@ -4,6 +4,8 @@
 // @author       vtfradan
 // @version      42
 // @description  ОСТОРОЖНО!!!! ВАБКОДИНГ!!!! Снежный ивент для пользователей ИТД. Обратный отсчёт до НГ 2027, снежки, гирлянды и другое
+// @updateURL    https://raw.githubusercontent.com/vtfradan/winter-event-itd-2027/main/%D0%97%D0%B8%D0%BC%D0%BD%D0%B8%D0%B9%20%D0%98%D0%A2%D0%94%202027.user.js
+// @downloadURL  https://raw.githubusercontent.com/vtfradan/winter-event-itd-2027/main/%D0%97%D0%B8%D0%BC%D0%BD%D0%B8%D0%B9%20%D0%98%D0%A2%D0%94%202027.user.js
 // @match        *://xn--d1ah4a.com/*
 // @match        *://*.xn--d1ah4a.com/*
 // @match        *://итд.com/*
