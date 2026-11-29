@@ -2,7 +2,7 @@
 // @name         Зимний ИТД 2027
 // @namespace    winter2027
 // @author       vtfradan
-// @version      42
+// @version      12
 // @description  ОСТОРОЖНО!!!! ВАБКОДИНГ!!!! Снежный ивент для пользователей ИТД. Обратный отсчёт до НГ 2027, снежки, гирлянды и другое
 // @updateURL    https://raw.githubusercontent.com/vtfradan/winter-event-itd-2027/main/Зимний%20ИТД%202027.user.js
 // @downloadURL  https://raw.githubusercontent.com/vtfradan/winter-event-itd-2027/main/%Зимний%20ИТД%202027.user.js
