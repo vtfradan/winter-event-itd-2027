@@ -1943,7 +1943,7 @@
             const spacing = 34;
             const corner = 20;
             const topSag = 7;
-            const bottomSag = 24;
+            const bottomSag = 14;
             const full = mode === 'all';
 
             const points = [];
