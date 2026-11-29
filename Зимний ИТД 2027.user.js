@@ -3,7 +3,7 @@
 // @namespace    winter2027
 // @author       vtfradan
 // @version      42
-// @description  Winter snow, Santa hats, Christmas garlands and countdown
+// @description  ОСТОРОЖНО!!!! ВАБКОДИНГ!!!! Снежный ивент для пользователей ИТД. Обратный отсчёт до НГ 2027, снежки, гирлянды и другое
 // @match        *://xn--d1ah4a.com/*
 // @match        *://*.xn--d1ah4a.com/*
 // @match        *://итд.com/*
